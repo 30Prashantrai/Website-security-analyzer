@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+reports/*.pdf
+reports/*.csv
+reports/*.json
+deployment/*.log
+website_security_analyzer/reports/*.pdf
+website_security_analyzer/reports/*.csv
+website_security_analyzer/reports/*.json
+

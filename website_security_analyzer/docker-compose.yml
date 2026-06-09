@@ -1,0 +1,10 @@
+services:
+  website-security-analyzer:
+    build: .
+    container_name: website-security-analyzer
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    read_only: false
